@@ -1,0 +1,164 @@
+::: rankings for AFC
+1 Jacksonville
+2 Buffalo
+3 Kansas City
+4 Cincinnati
+5 Denver
+6 Pittsburgh
+7 New England
+8 Houston
+9 Las Vegas
+10 Cleveland
+11 New York Jets
+12 Baltimore
+13 Miami
+14 Indianapolis
+15 Tennessee
+16 Los Angeles Chargers
+::: rankings for NFC
+1 San Francisco
+2 Chicago
+3 Detroit
+4 Los Angeles Rams
+5 Minnesota
+6 Seattle
+7 Green Bay
+8 Tampa Bay
+9 Carolina
+10 New York Giants
+11 Dallas
+12 Washington
+13 Atlanta
+14 New Orleans
+15 Philadelphia
+16 Arizona
+::: rankings for overall
+1 Jacksonville
+2 Buffalo
+3 San Francisco
+4 Kansas City
+5 Cincinnati
+6 Chicago
+7 Detroit
+8 Los Angeles Rams
+9 Minnesota
+10 Seattle
+11 Denver
+12 Pittsburgh
+13 New England
+14 Houston
+15 Green Bay
+16 Tampa Bay
+17 Carolina
+18 New York Giants
+19 Dallas
+20 Washington
+21 Las Vegas
+22 Cleveland
+23 Atlanta
+24 New York Jets
+25 New Orleans
+26 Baltimore
+27 Philadelphia
+28 Miami
+29 Indianapolis
+30 Arizona
+31 Tennessee
+32 Los Angeles Chargers
+::: earned rankings for AFC
+1 Buffalo actualWins=10 expectedWins=8.643323842967398 otherWins=5.879142777744166 actual-other=4.120857222255834
+2 Denver actualWins=9 expectedWins=6.409173803908267 otherWins=5.583330596540899 actual-other=3.4166694034591014
+3 Kansas City actualWins=9 expectedWins=8.391499715503782 otherWins=6.267340450736217 actual-other=2.732659549263783
+4 Pittsburgh actualWins=8 expectedWins=7.009575367367184 otherWins=6.15190867304177 actual-other=1.8480913269582304
+5 Cincinnati actualWins=8 expectedWins=8.462685048678741 otherWins=6.234640855739478 actual-other=1.7653591442605219
+6 New England actualWins=7 expectedWins=6.036786373238967 otherWins=5.289921935925602 actual-other=1.7100780640743984
+7 Jacksonville actualWins=8 expectedWins=9.18184330270215 otherWins=6.489993765539647 actual-other=1.510006234460353
+8 Cleveland actualWins=7 expectedWins=4.884005013849281 otherWins=6.107998666574878 actual-other=0.8920013334251218
+9 Las Vegas actualWins=5 expectedWins=4.6792256375459305 otherWins=5.603814787042593 actual-other=-0.6038147870425927
+10 Houston actualWins=5 expectedWins=7.024211979079143 otherWins=6.462191051454089 actual-other=-1.4621910514540888
+11 New York Jets actualWins=4 expectedWins=4.854071156711256 otherWins=6.122347415299656 actual-other=-2.1223474152996564
+12 Baltimore actualWins=4 expectedWins=4.610611354670039 otherWins=6.205882950393741 actual-other=-2.2058829503937414
+13 Indianapolis actualWins=3 expectedWins=3.8770647336582007 otherWins=6.059091542722576 actual-other=-3.0590915427225758
+14 Miami actualWins=1 expectedWins=3.154457697670167 otherWins=5.2136175423733 actual-other=-4.2136175423733
+15 Tennessee actualWins=2 expectedWins=3.2724162962203596 otherWins=6.227794004431342 actual-other=-4.227794004431342
+16 Los Angeles Chargers actualWins=1 expectedWins=2.8695972275359947 otherWins=5.7923174378538 actual-other=-4.7923174378538
+::: earned rankings for NFC
+1 San Francisco actualWins=11 expectedWins=8.896446888032006 otherWins=6.21817037385101 actual-other=4.78182962614899
+2 Chicago actualWins=10 expectedWins=7.691824007046599 otherWins=5.833419366438963 actual-other=4.166580633561037
+3 Minnesota actualWins=9 expectedWins=7.12993105486747 otherWins=5.705471909862887 actual-other=3.2945280901371126
+4 Detroit actualWins=9 expectedWins=7.865780492095167 otherWins=6.218975918078818 actual-other=2.7810240819211822
+5 Green Bay actualWins=7 expectedWins=5.850726393201566 otherWins=5.4635291495242155 actual-other=1.5364708504757845
+6 Seattle actualWins=7 expectedWins=7.4004658090563 otherWins=6.0536424536644935 actual-other=0.9463575463355065
+7 New York Giants actualWins=7.5 expectedWins=6.188742296728528 otherWins=6.581993577114004 actual-other=0.9180064228859957
+8 Los Angeles Rams actualWins=7 expectedWins=7.905435547216447 otherWins=6.353205109859812 actual-other=0.6467948901401881
+9 Carolina actualWins=6 expectedWins=5.847203062434426 otherWins=5.887134666613727 actual-other=0.11286533338627258
+10 Washington actualWins=5.5 expectedWins=5.712540357789621 otherWins=6.464978215001732 actual-other=-0.9649782150017323
+11 Tampa Bay actualWins=4 expectedWins=6.253628435310224 otherWins=5.955753474879249 actual-other=-1.9557534748792493
+12 Arizona actualWins=4 expectedWins=3.076361500212943 otherWins=5.999720942755393 actual-other=-1.9997209427553928
+13 Philadelphia actualWins=4 expectedWins=4.345936400237577 otherWins=6.23079525437981 actual-other=-2.23079525437981
+14 Dallas actualWins=5 expectedWins=6.859366196177579 otherWins=7.306346344103526 actual-other=-2.3063463441035257
+15 Atlanta actualWins=3 expectedWins=3.9814897815236923 otherWins=5.313684668748768 actual-other=-2.3136846687487678
+16 New Orleans actualWins=3 expectedWins=4.633573226762997 otherWins=5.980288697381993 actual-other=-2.980288697381993
+::: earned rankings for overall
+1 San Francisco actualWins=11 expectedWins=8.896446888032006 otherWins=6.21817037385101 actual-other=4.78182962614899
+2 Chicago actualWins=10 expectedWins=7.691824007046599 otherWins=5.833419366438963 actual-other=4.166580633561037
+3 Buffalo actualWins=10 expectedWins=8.643323842967398 otherWins=5.879142777744166 actual-other=4.120857222255834
+4 Denver actualWins=9 expectedWins=6.409173803908267 otherWins=5.583330596540899 actual-other=3.4166694034591014
+5 Minnesota actualWins=9 expectedWins=7.12993105486747 otherWins=5.705471909862887 actual-other=3.2945280901371126
+6 Detroit actualWins=9 expectedWins=7.865780492095167 otherWins=6.218975918078818 actual-other=2.7810240819211822
+7 Kansas City actualWins=9 expectedWins=8.391499715503782 otherWins=6.267340450736217 actual-other=2.732659549263783
+8 Pittsburgh actualWins=8 expectedWins=7.009575367367184 otherWins=6.15190867304177 actual-other=1.8480913269582304
+9 Cincinnati actualWins=8 expectedWins=8.462685048678741 otherWins=6.234640855739478 actual-other=1.7653591442605219
+10 New England actualWins=7 expectedWins=6.036786373238967 otherWins=5.289921935925602 actual-other=1.7100780640743984
+11 Green Bay actualWins=7 expectedWins=5.850726393201566 otherWins=5.4635291495242155 actual-other=1.5364708504757845
+12 Jacksonville actualWins=8 expectedWins=9.18184330270215 otherWins=6.489993765539647 actual-other=1.510006234460353
+13 Seattle actualWins=7 expectedWins=7.4004658090563 otherWins=6.0536424536644935 actual-other=0.9463575463355065
+14 New York Giants actualWins=7.5 expectedWins=6.188742296728528 otherWins=6.581993577114004 actual-other=0.9180064228859957
+15 Cleveland actualWins=7 expectedWins=4.884005013849281 otherWins=6.107998666574878 actual-other=0.8920013334251218
+16 Los Angeles Rams actualWins=7 expectedWins=7.905435547216447 otherWins=6.353205109859812 actual-other=0.6467948901401881
+17 Carolina actualWins=6 expectedWins=5.847203062434426 otherWins=5.887134666613727 actual-other=0.11286533338627258
+18 Las Vegas actualWins=5 expectedWins=4.6792256375459305 otherWins=5.603814787042593 actual-other=-0.6038147870425927
+19 Washington actualWins=5.5 expectedWins=5.712540357789621 otherWins=6.464978215001732 actual-other=-0.9649782150017323
+20 Houston actualWins=5 expectedWins=7.024211979079143 otherWins=6.462191051454089 actual-other=-1.4621910514540888
+21 Tampa Bay actualWins=4 expectedWins=6.253628435310224 otherWins=5.955753474879249 actual-other=-1.9557534748792493
+22 Arizona actualWins=4 expectedWins=3.076361500212943 otherWins=5.999720942755393 actual-other=-1.9997209427553928
+23 New York Jets actualWins=4 expectedWins=4.854071156711256 otherWins=6.122347415299656 actual-other=-2.1223474152996564
+24 Baltimore actualWins=4 expectedWins=4.610611354670039 otherWins=6.205882950393741 actual-other=-2.2058829503937414
+25 Philadelphia actualWins=4 expectedWins=4.345936400237577 otherWins=6.23079525437981 actual-other=-2.23079525437981
+26 Dallas actualWins=5 expectedWins=6.859366196177579 otherWins=7.306346344103526 actual-other=-2.3063463441035257
+27 Atlanta actualWins=3 expectedWins=3.9814897815236923 otherWins=5.313684668748768 actual-other=-2.3136846687487678
+28 New Orleans actualWins=3 expectedWins=4.633573226762997 otherWins=5.980288697381993 actual-other=-2.980288697381993
+29 Indianapolis actualWins=3 expectedWins=3.8770647336582007 otherWins=6.059091542722576 actual-other=-3.0590915427225758
+30 Miami actualWins=1 expectedWins=3.154457697670167 otherWins=5.2136175423733 actual-other=-4.2136175423733
+31 Tennessee actualWins=2 expectedWins=3.2724162962203596 otherWins=6.227794004431342 actual-other=-4.227794004431342
+32 Los Angeles Chargers actualWins=1 expectedWins=2.8695972275359947 otherWins=5.7923174378538 actual-other=-4.7923174378538
+results: prob=0.4825727381312961 Kansas City--Los Angeles Rams actual=17--10 predicted=13.738615696152507--14.350381675535054
+results: prob=0.5701564423424811 Green Bay--New Orleans actual=33--20 predicted=21.485086628265528--19.01027206757333
+results: prob=0.6960706244439157 San Francisco--New York Giants actual=33--23 predicted=29.722641420247186--22.538788667632463
+results: prob=0.4823058305459462 Chicago--Jacksonville actual=27--9 predicted=18.11286185454042--18.73400345207038
+results: prob=0.3765922801083845 Tennessee--Washington actual=27--20 predicted=20.42114982617534--24.823352592619106
+results: prob=0.8432536152086394 Tampa Bay--Los Angeles Chargers actual=20--12 predicted=26.809128362066723--12.69824545195517
+results: prob=0.6664952912441676 Detroit--Atlanta actual=20--12 predicted=26.989768209605373--20.96618396771265
+results: prob=0.28831121934697757 Cleveland--Cincinnati actual=27--10 predicted=22.140450844007972--29.957001620423732
+results: prob=0.4939984599480376 Arizona--Philadelphia actual=39--38 predicted=15.78400765433738--15.994626418682074
+results: prob=0.8124144848522137 Denver--Miami actual=41--10 predicted=26.01659497179422--13.600990492466739
+results: prob=0.39847412846065156 New England--Buffalo actual=26--24 predicted=20.71028617135219--24.31246686517793
+results: prob=0.709965730832002 Minnesota--Carolina actual=30--17 predicted=18.897902325949886--11.151917798666865
+results: prob=0.6104184312649712 Pittsburgh--Houston actual=13--10 predicted=17.91165141271401--13.985914545823832
+results: prob=0.7354739132348382 Seattle--Dallas actual=36--10 predicted=30.63447147757747--21.82212186609105
+predictions: prob=0.5278499266776012 New England--Minnesota predicted=11.819391981005378--10.841265018965876 spread=0.9781269620395019
+predictions: prob=0.5743440559399752 Tampa Bay--Baltimore  predicted=20.068518417056595--17.44429101013868 spread=2.624227406917914
+predictions: prob=0.5991182155891193 Philadelphia--Indianapolis predicted=21.465767634653997--17.950852446439477 spread=3.5149151882145198
+predictions: prob=0.9004235869423204 Detroit--Tennessee predicted=39.50673188985001--21.531166838233403 spread=17.975565051616606
+predictions: prob=0.5543691907310985 Houston--Washington  predicted=21.549260349993197--19.63534857521281 spread=1.913911774780388
+predictions: prob=0.6406285708842665 Cleveland--Atlanta predicted=17.269433343521467--12.227481150562014 spread=5.041952192959453
+predictions: prob=0.6500845689661393 Denver--New York Jets  predicted=25.106675156708228--19.70899202656493 spread=5.3976831301432995
+predictions: prob=0.8170397390428181 Chicago--Miami  predicted=29.157763699986482--16.49978657243725 spread=12.65797712754923
+predictions: prob=0.7118608529320671 Carolina--New Orleans predicted=26.332233247596772--18.508624487524273 spread=7.823608760072499
+predictions: prob=0.7590284835096769 Las Vegas--Los Angeles Chargers predicted=27.255744535619954--17.411212212130764 spread=9.84453232348919
+predictions: prob=0.5178466122618858 Kansas City--Cincinnati  predicted=19.596523560114207--18.97002700482795 spread=0.6264965552862556
+predictions: prob=0.7869394744137619 Seattle--New York Giants predicted=25.693675938298764--14.551819897002915 spread=11.14185604129585
+predictions: prob=0.7115958115349853 San Francisco--Los Angeles Rams predicted=24.040941087822322--16.2282028504401 spread=7.812738237382224
+predictions: prob=0.6050490657794043 Buffalo--Green Bay  predicted=25.061029959261464--21.330897335108382 spread=3.7301326241530823
+predictions: prob=0.7310695695169935 Jacksonville--Pittsburgh predicted=20.193171345578218--11.568457356421732 spread=8.624713989156486
+::: forecastStatistics {0: {'expected': 2.111279413717201, 'actual': 1, 'total': 4}, 1: {'expected': 3.197917938384018, 'actual': 3, 'total': 5}, 2: {'expected': 2.1571284247198625, 'actual': 2, 'total': 3}, 3: {'expected': 1.655668100060853, 'actual': 2, 'total': 2}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 9.121993876881936, 'actual': 8, 'total': 14, 'year': 2026}}::: detailedStatistics {'weekb1': {'conf': {0: {'expected': 1.7274755732138811, 'actual': 3, 'total': 3}, 1: {'expected': 0, 'actual': 0, 'total': 0}, 2: {'expected': 1.5473891881314814, 'actual': 1, 'total': 2}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 3.2748647613453628, 'actual': 4, 'total': 5, 'year': 2026}}, 'nonConf': {0: {'expected': 1.0501958389573214, 'actual': 1, 'total': 2}, 1: {'expected': 1.3705676663008974, 'actual': 0, 'total': 2}, 2: {'expected': 1.5047182884279628, 'actual': 1, 'total': 2}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0.9089731265688817, 'actual': 1, 'total': 1}, 5: {'expected': 4.834454920255063, 'actual': 3, 'total': 7, 'year': 2026}}, 'nonDiv': {0: {'expected': 0.5360715979792516, 'actual': 0, 'total': 1}, 1: {'expected': 0.6298916206570458, 'actual': 1, 'total': 1}, 2: {'expected': 1.498233201721772, 'actual': 1, 'total': 2}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 2.6641964203580697, 'actual': 2, 'total': 4, 'year': 2026}}}, 'week02': {'conf': {0: {'expected': 1.092444258664248, 'actual': 1, 'total': 2}, 1: {'expected': 1.3000816546396614, 'actual': 0, 'total': 2}, 2: {'expected': 0.7709310517659941, 'actual': 0, 'total': 1}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 3.163456965069903, 'actual': 1, 'total': 5, 'year': 2026}}, 'nonConf': {0: {'expected': 1.6821815714997275, 'actual': 1, 'total': 3}, 1: {'expected': 0, 'actual': 0, 'total': 0}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 1.6865741922074844, 'actual': 1, 'total': 2}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 3.368755763707212, 'actual': 2, 'total': 5, 'year': 2026}}, 'nonDiv': {0: {'expected': 0, 'actual': 0, 'total': 0}, 1: {'expected': 1.2891584835600616, 'actual': 2, 'total': 2}, 2: {'expected': 1.5300616279684247, 'actual': 0, 'total': 2}, 3: {'expected': 0.8057641996491115, 'actual': 0, 'total': 1}, 4: {'expected': 0.9031120709237506, 'actual': 1, 'total': 1}, 5: {'expected': 4.5280963821013485, 'actual': 3, 'total': 6, 'year': 2026}}}, 'week03': {'conf': {0: {'expected': 0, 'actual': 0, 'total': 0}, 1: {'expected': 1.335841588128799, 'actual': 1, 'total': 2}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0.9375530563750977, 'actual': 1, 'total': 1}, 5: {'expected': 2.2733946445038966, 'actual': 2, 'total': 3, 'year': 2026}}, 'nonConf': {0: {'expected': 0.5279474849386727, 'actual': 0, 'total': 1}, 1: {'expected': 0.6909782841366302, 'actual': 1, 'total': 1}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 4.725196162692761, 'actual': 3, 'total': 5}, 5: {'expected': 5.944121931768064, 'actual': 4, 'total': 7, 'year': 2026}}, 'nonDiv': {0: {'expected': 0.5212714442090689, 'actual': 0, 'total': 1}, 1: {'expected': 0.6053975716982742, 'actual': 0, 'total': 1}, 2: {'expected': 2.294179883189799, 'actual': 2, 'total': 3}, 3: {'expected': 0.8009955572696328, 'actual': 1, 'total': 1}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 4.2218444563667745, 'actual': 3, 'total': 6, 'year': 2026}}}, 'week04': {'conf': {0: {'expected': 1.0830533036968548, 'actual': 0, 'total': 2}, 1: {'expected': 0.674339762840998, 'actual': 1, 'total': 1}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 0.848808941366112, 'actual': 0, 'total': 1}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 2.6062020079039643, 'actual': 1, 'total': 4, 'year': 2026}}, 'nonConf': {0: {'expected': 0.5999036481549558, 'actual': 0, 'total': 1}, 1: {'expected': 1.2545975775515363, 'actual': 2, 'total': 2}, 2: {'expected': 1.5337314516919944, 'actual': 1, 'total': 2}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0.9300067862248016, 'actual': 1, 'total': 1}, 5: {'expected': 4.318239463623288, 'actual': 4, 'total': 6, 'year': 2026}}, 'nonDiv': {0: {'expected': 1.0847392446549766, 'actual': 1, 'total': 2}, 1: {'expected': 0, 'actual': 0, 'total': 0}, 2: {'expected': 0.7989548092689612, 'actual': 1, 'total': 1}, 3: {'expected': 0.8921501029106633, 'actual': 1, 'total': 1}, 4: {'expected': 1.8565257368545374, 'actual': 2, 'total': 2}, 5: {'expected': 4.632369893689138, 'actual': 5, 'total': 6, 'year': 2026}}}, 'week05': {'conf': {0: {'expected': 1.1005112793087255, 'actual': 1, 'total': 2}, 1: {'expected': 0.6170576962947281, 'actual': 1, 'total': 1}, 2: {'expected': 0.7519368267251454, 'actual': 1, 'total': 1}, 3: {'expected': 0.8055919861147587, 'actual': 0, 'total': 1}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 3.275097788443358, 'actual': 3, 'total': 5, 'year': 2026}}, 'nonConf': {0: {'expected': 2.667436341368213, 'actual': 5, 'total': 5}, 1: {'expected': 0.6266307601331642, 'actual': 0, 'total': 1}, 2: {'expected': 0.726049797060228, 'actual': 1, 'total': 1}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 4.020116898561605, 'actual': 6, 'total': 7, 'year': 2026}}, 'nonDiv': {0: {'expected': 0.5624483383211023, 'actual': 0, 'total': 1}, 1: {'expected': 0.697404175214198, 'actual': 0, 'total': 1}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0.939917159717962, 'actual': 1, 'total': 1}, 5: {'expected': 2.1997696732532623, 'actual': 1, 'total': 3, 'year': 2026}}}, 'week06': {'conf': {0: {'expected': 0.5356140557022571, 'actual': 1, 'total': 1}, 1: {'expected': 0, 'actual': 0, 'total': 0}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 3.4107576945426388, 'actual': 1, 'total': 4}, 4: {'expected': 0.9396915531237766, 'actual': 1, 'total': 1}, 5: {'expected': 4.8860633033686725, 'actual': 3, 'total': 6, 'year': 2026}}, 'nonConf': {0: {'expected': 1.6023271046791998, 'actual': 2, 'total': 3}, 1: {'expected': 0.6021896830187261, 'actual': 1, 'total': 1}, 2: {'expected': 0.7415511693196096, 'actual': 1, 'total': 1}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0.9434788310532427, 'actual': 1, 'total': 1}, 5: {'expected': 3.8895467880707786, 'actual': 5, 'total': 6, 'year': 2026}}, 'nonDiv': {0: {'expected': 1.0444948155889644, 'actual': 1, 'total': 2}, 1: {'expected': 0, 'actual': 0, 'total': 0}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 1.0444948155889644, 'actual': 1, 'total': 2, 'year': 2026}}}, 'week07': {'conf': {0: {'expected': 1.6792382933684793, 'actual': 1, 'total': 3}, 1: {'expected': 0, 'actual': 0, 'total': 0}, 2: {'expected': 1.4658804834095012, 'actual': 0, 'total': 2}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 3.1451187767779807, 'actual': 1, 'total': 5, 'year': 2026}}, 'nonConf': {0: {'expected': 0.5642121548332181, 'actual': 0, 'total': 1}, 1: {'expected': 0.6731825279055801, 'actual': 1, 'total': 1}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 1.237394682738798, 'actual': 1, 'total': 2, 'year': 2026}}, 'nonDiv': {0: {'expected': 2.263713230770617, 'actual': 3, 'total': 4}, 1: {'expected': 0.6637813551048228, 'actual': 1, 'total': 1}, 2: {'expected': 0.7965960715216844, 'actual': 0, 'total': 1}, 3: {'expected': 0.8460231220927212, 'actual': 1, 'total': 1}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 4.570113779489844, 'actual': 5, 'total': 7, 'year': 2026}}}, 'week08': {'conf': {0: {'expected': 1.637024460318273, 'actual': 2, 'total': 3}, 1: {'expected': 0.6705493526400501, 'actual': 1, 'total': 1}, 2: {'expected': 1.4412333235513042, 'actual': 2, 'total': 2}, 3: {'expected': 0.8425795949614057, 'actual': 1, 'total': 1}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 4.591386731471033, 'actual': 6, 'total': 7, 'year': 2026}}, 'nonConf': {0: {'expected': 0.5591064215155747, 'actual': 0, 'total': 1}, 1: {'expected': 2.0112269749539573, 'actual': 2, 'total': 3}, 2: {'expected': 0.7981497269781984, 'actual': 0, 'total': 1}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0.9328488981782554, 'actual': 1, 'total': 1}, 5: {'expected': 4.301332021625985, 'actual': 3, 'total': 6, 'year': 2026}}, 'nonDiv': {0: {'expected': 0, 'actual': 0, 'total': 0}, 1: {'expected': 0, 'actual': 0, 'total': 0}, 2: {'expected': 0.7928842361420863, 'actual': 1, 'total': 1}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 0.7928842361420863, 'actual': 1, 'total': 1, 'year': 2026}}}, 'week09': {'conf': {0: {'expected': 0.5106910363075012, 'actual': 1, 'total': 1}, 1: {'expected': 0, 'actual': 0, 'total': 0}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 0.8369070629515266, 'actual': 1, 'total': 1}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 1.3475980992590277, 'actual': 2, 'total': 2, 'year': 2026}}, 'nonConf': {0: {'expected': 0, 'actual': 0, 'total': 0}, 1: {'expected': 1.9550623987257874, 'actual': 3, 'total': 3}, 2: {'expected': 1.5092498917756922, 'actual': 2, 'total': 2}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 3.4643122905014803, 'actual': 5, 'total': 5, 'year': 2026}}, 'nonDiv': {0: {'expected': 2.154578837855289, 'actual': 2, 'total': 4}, 1: {'expected': 1.9362430167885623, 'actual': 1, 'total': 3}, 2: {'expected': 0.7757447193148981, 'actual': 1, 'total': 1}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 4.866566573958749, 'actual': 4, 'total': 8, 'year': 2026}}}, 'week10': {'conf': {0: {'expected': 1.0892532599232756, 'actual': 1, 'total': 2}, 1: {'expected': 2.0094964775968176, 'actual': 2, 'total': 3}, 2: {'expected': 0.7510463465534645, 'actual': 1, 'total': 1}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0.905754841969719, 'actual': 1, 'total': 1}, 5: {'expected': 4.755550926043277, 'actual': 5, 'total': 7, 'year': 2026}}, 'nonConf': {0: {'expected': 1.1626106331566572, 'actual': 1, 'total': 2}, 1: {'expected': 0.6478570945807575, 'actual': 1, 'total': 1}, 2: {'expected': 0.73839918133246, 'actual': 0, 'total': 1}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 2.548866909069875, 'actual': 2, 'total': 4, 'year': 2026}}, 'nonDiv': {0: {'expected': 1.1594861600606203, 'actual': 2, 'total': 2}, 1: {'expected': 0.6057446524541761, 'actual': 1, 'total': 1}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 1.7652308125147964, 'actual': 3, 'total': 3, 'year': 2026}}}, 'week11': {'conf': {0: {'expected': 0, 'actual': 0, 'total': 0}, 1: {'expected': 0, 'actual': 0, 'total': 0}, 2: {'expected': 1.5242735777526182, 'actual': 2, 'total': 2}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0.9012376469543462, 'actual': 1, 'total': 1}, 5: {'expected': 2.4255112247069643, 'actual': 3, 'total': 3, 'year': 2026}}, 'nonConf': {0: {'expected': 1.0928013696379635, 'actual': 2, 'total': 2}, 1: {'expected': 0.6111420882138505, 'actual': 1, 'total': 1}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 0.848670653866364, 'actual': 1, 'total': 1}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 2.552614111718178, 'actual': 4, 'total': 4, 'year': 2026}}, 'nonDiv': {0: {'expected': 0, 'actual': 0, 'total': 0}, 1: {'expected': 0.6914642942166629, 'actual': 1, 'total': 1}, 2: {'expected': 2.289627988317292, 'actual': 1, 'total': 3}, 3: {'expected': 0.8142372985492821, 'actual': 0, 'total': 1}, 4: {'expected': 0.9005943275376962, 'actual': 1, 'total': 1}, 5: {'expected': 4.695923908620933, 'actual': 3, 'total': 6, 'year': 2026}}}, 'week12': {'conf': {0: {'expected': 0.5738022286082632, 'actual': 0, 'total': 1}, 1: {'expected': 0.6062722604140331, 'actual': 0, 'total': 1}, 2: {'expected': 2.213258148509057, 'actual': 1, 'total': 3}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0.951732682525464, 'actual': 1, 'total': 1}, 5: {'expected': 4.345065320056818, 'actual': 2, 'total': 6, 'year': 2026}}, 'nonConf': {0: {'expected': 1.6648411753479833, 'actual': 1, 'total': 3}, 1: {'expected': 1.9342996467077958, 'actual': 3, 'total': 3}, 2: {'expected': 1.5837070251664755, 'actual': 2, 'total': 2}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 5.182847847222255, 'actual': 6, 'total': 8, 'year': 2026}}, 'nonDiv': {0: {'expected': 0.5666401109519006, 'actual': 1, 'total': 1}, 1: {'expected': 0, 'actual': 0, 'total': 0}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 0.8644139119634957, 'actual': 1, 'total': 1}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 1.4310540229153963, 'actual': 2, 'total': 2, 'year': 2026}}}, 'week13': {'conf': {0: {'expected': 0, 'actual': 0, 'total': 0}, 1: {'expected': 0.6015258715393484, 'actual': 0, 'total': 1}, 2: {'expected': 0.7116887806530224, 'actual': 0, 'total': 1}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 1.3132146521923709, 'actual': 0, 'total': 2, 'year': 2026}}, 'nonConf': {0: {'expected': 1.0761579823944434, 'actual': 1, 'total': 2}, 1: {'expected': 1.9729843469530544, 'actual': 3, 'total': 3}, 2: {'expected': 1.4454396440668402, 'actual': 2, 'total': 2}, 3: {'expected': 0.8124144848522137, 'actual': 1, 'total': 1}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 5.306996458266552, 'actual': 7, 'total': 8, 'year': 2026}}, 'nonDiv': {0: {'expected': 1.0351214313227577, 'actual': 0, 'total': 2}, 1: {'expected': 0.6234077198916155, 'actual': 0, 'total': 1}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 0.8432536152086394, 'actual': 1, 'total': 1}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 2.5017827664230126, 'actual': 1, 'total': 4, 'year': 2026}}}, 'week14': {'conf': {0: {'expected': 0, 'actual': 0, 'total': 0}, 1: {'expected': 0, 'actual': 0, 'total': 0}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 0, 'actual': 0, 'total': 0}}, 'nonConf': {0: {'expected': 0, 'actual': 0, 'total': 0}, 1: {'expected': 0, 'actual': 0, 'total': 0}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 0, 'actual': 0, 'total': 0}}, 'nonDiv': {0: {'expected': 0, 'actual': 0, 'total': 0}, 1: {'expected': 0, 'actual': 0, 'total': 0}, 2: {'expected': 0, 'actual': 0, 'total': 0}, 3: {'expected': 0, 'actual': 0, 'total': 0}, 4: {'expected': 0, 'actual': 0, 'total': 0}, 5: {'expected': 0, 'actual': 0, 'total': 0}}}}

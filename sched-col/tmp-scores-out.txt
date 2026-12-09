@@ -1,78 +1,19 @@
-2026,13,week13,2026-11-24,team1Home,24,Western Michigan,28,Miami - Ohio
-2026,13,week13,2026-11-24,team1Home,17,Eastern Michigan,12,Kent State
-2026,13,week13,2026-11-26,team1Home,48,Texas Tech,27,Texas Christian
-2026,13,week13,2026-11-27,team1Home,10,Florida State,26,Florida
-2026,13,week13,2026-11-27,team1Home,31,Iowa,7,Nebraska
-2026,13,week13,2026-11-27,team1Home,41,Mississippi,17,Mississippi State
-2026,13,week13,2026-11-27,team1Home,6,Texas A&M,16,Texas
-2026,13,week13,2026-11-27,team1Home,31,Memphis,35,Temple
-2026,13,week13,2026-11-27,team1Home,52,Utah,28,West Virginia
-2026,13,week13,2026-11-27,team1Home,28,Texas - San Antonio,22,Tulsa
-2026,13,week13,2026-11-27,team1Home,28,Wisconsin,5,Minnesota
-2026,13,week13,2026-11-27,team1Home,20,South Alabama,13,Appalachian State
-2026,13,week13,2026-11-27,team1Home,31,San Jose State,38,North Dakota State
-2026,13,week13,2026-11-27,team1Home,9,Akron,17,Buffalo
-2026,13,week13,2026-11-27,team1Home,31,Ohio,34,Toledo
-2026,13,week13,2026-11-27,team1Home,42,New Mexico,19,Air Force
-2026,13,week13,2026-11-28,team1Home,16,East Carolina,42,Florida Atlantic
-2026,13,week13,2026-11-28,team1Home,34,South Florida,24,Tulane
-2026,13,week13,2026-11-28,team1Home,23,Alabama,30,Auburn
-2026,13,week13,2026-11-28,team1Home,42,Arizona,21,Arizona State
-2026,13,week13,2026-11-28,team1Home,10,Arkansas,25,Louisiana State
-2026,13,week13,2026-11-28,team1Home,42,Brigham Young,10,Cincinnati
-2026,13,week13,2026-11-28,team1Home,41,California,17,Pittsburgh
-2026,13,week13,2026-11-28,team1Home,26,North Carolina - Charlotte,28,Navy
-2026,13,week13,2026-11-28,team1Home,21,Clemson,17,South Carolina
-2026,13,week13,2026-11-28,team1Home,47,Colorado,28,Central Florida
-2026,13,week13,2026-11-28,team1Home,63,Georgia,0,Georgia Tech
-2026,13,week13,2026-11-28,team1Home,30,Houston,27,Baylor
-2026,13,week13,2026-11-28,team1Home,31,Northwestern,17,Illinois
-2026,13,week13,2026-11-28,team1Home,41,Indiana,14,Purdue
-2026,13,week13,2026-11-28,team1Home,38,Iowa State,20,Kansas State
-2026,13,week13,2026-11-28,team1Home,24,Kentucky,21,Louisville
-2026,13,week13,2026-11-28,team1Home,26,Maryland,27,Penn State
-2026,13,week13,2026-11-28,team1Home,45,Miami - Florida,11,Boston College
-2026,13,week13,2026-11-28,team1Home,31,Missouri,34,Oklahoma
-2026,13,week13,2026-11-28,team1Home,35,North Carolina,6,North Carolina State
-2026,13,week13,2026-11-28,team1Home,23,North Texas,8,Alabama - Birmingham
-2026,13,week13,2026-11-28,team1Home,45,Ohio State,0,Michigan
-2026,13,week13,2026-11-28,team1Home,49,Oklahoma State,47,Kansas
-2026,13,week13,2026-11-28,team1Home,27,Oregon,33,Washington
-2026,13,week13,2026-11-28,team1Home,17,Rice,35,Army
-2026,13,week13,2026-11-28,team1Home,21,Rutgers,25,Michigan State
-2026,13,week13,2026-11-28,team1Home,35,Stanford,34,Southern Methodist
-2026,13,week13,2026-11-28,team1Home,17,Syracuse,52,Notre Dame
-2026,13,week13,2026-11-28,team1Home,10,California - Los Angeles,45,Southern California
-2026,13,week13,2026-11-28,team1Home,12,Vanderbilt,26,Tennessee
-2026,13,week13,2026-11-28,team1Home,13,Virginia Tech,37,Virginia
-2026,13,week13,2026-11-28,team1Home,31,Wake Forest,7,Duke
-2026,13,week13,2026-11-28,team1Home,10,Wyoming,17,Connecticut
-2026,13,week13,2026-11-28,team1Home,16,Hawaii,13,Sacramento State
-2026,13,week13,2026-11-28,team1Home,38,Georgia State,40,Louisiana - Lafayette
-2026,13,week13,2026-11-28,neutral,29,Grambling,31,Southern
-2026,13,week13,2026-11-28,team1Home,21,Arkansas State,7,Troy State
-2026,13,week13,2026-11-28,team1Home,14,Delaware,28,Jacksonville State
-2026,13,week13,2026-11-28,team1Home,17,Northeast Louisiana,27,Marshall
-2026,13,week13,2026-11-28,team1Home,41,Georgia Southern,3,Louisiana Tech
-2026,13,week13,2026-11-28,team1Home,34,Nevada - Las Vegas,14,Nevada - Reno
-2026,13,week13,2026-11-28,team1Home,31,Northern Illinois,24,Texas - El Paso
-2026,13,week13,2026-11-28,team1Home,10,Ball State,17,Central Michigan
-2026,13,week13,2026-11-28,team1Home,13,Bowling Green,16,Massachusetts
-2026,13,week13,2026-11-28,team1Home,66,James Madison,10,Coastal Carolina
-2026,13,week13,2026-11-28,team1Home,49,Middle Tennessee State,35,New Mexico State
-2026,13,week13,2026-11-28,team1Home,10,Old Dominion,27,Southern Mississippi
-2026,13,week13,2026-11-28,team1Home,31,Western Kentucky,35,Kennesaw State
-2026,13,week13,2026-11-28,team1Home,28,Florida International,16,Sam Houston State
-2026,13,week13,2026-11-28,team1Home,29,Missouri State,52,Liberty
-2026,13,week13,2026-11-28,team1Home,28,Colorado State,49,Boise State
-2026,13,week13,2026-11-28,team1Home,20,Washington State,14,San Diego State
-2026,13,week13,2026-11-28,team1Home,37,Utah State,31,Texas State - San Marcos
-2026,13,week13,2026-11-28,team1Home,38,Fresno State,22,Oregon State
-2026,13,week13,2026-11-28,team1Home,34,Monmouth,41,Harvard
-2026,13,week13,2026-11-28,team1Home,17,Lehigh,14,Albany
-2026,13,week13,2026-11-28,team1Home,41,North Dakota,38,Idaho State
-2026,13,week13,2026-11-28,team1Home,31,Tennessee Tech,13,Dayton
-2026,13,week13,2026-11-28,team1Home,48,Weber State,10,Western Illinois
-2026,13,week13,2026-11-28,team1Home,37,Austin Peay,30,Illinois State
-2026,13,week13,2026-11-28,team1Home,49,Northern Arizona,16,Long Island
-2026,13,week13,2026-11-28,team1Home,48,Montana,32,Incarnate Word
+2026,14,week14,2026-12-04,team1Home,17,Liberty,20,Jacksonville State
+2026,14,week14,2026-12-04,team1Home,28,Boise State,17,San Diego State
+2026,14,week14,2026-12-04,team1Home,41,Georgia Southern,17,Louisiana Tech
+2026,14,week14,2026-12-04,neutral,33,Texas Tech,34,Utah
+2026,14,week14,2026-12-04,team1Home,30,New Mexico,27,North Dakota State
+2026,14,week14,2026-12-05,neutral,31,Miami - Florida,34,Wake Forest
+2026,14,week14,2026-12-05,neutral,16,Buffalo,17,Toledo
+2026,14,week14,2026-12-05,neutral,17,Texas,34,Georgia
+2026,14,week14,2026-12-05,team1Home,39,Texas - San Antonio,38,North Texas
+2026,14,week14,2026-12-05,neutral,21,California - Los Angeles,31,Indiana
+2026,14,week14,2026-12-05,team1Home,55,Mercer,14,North Dakota
+2026,14,week14,2026-12-05,team1Home,52,Stephen F. Austin,7,Lehigh
+2026,14,week14,2026-12-05,team1Home,37,Lamar,43,Austin Peay
+2026,14,week14,2026-12-05,team1Home,48,Montana State,19,Harvard
+2026,14,week14,2026-12-05,team1Home,49,Tarleton State,14,Montana
+2026,14,week14,2026-12-05,team1Home,35,South Dakota,28,Northern Arizona
+2026,14,week14,2026-12-05,team1Home,38,Youngstown State,35,Tennessee Tech
+2026,14,week14,2026-12-05,team1Home,62,South Dakota State,27,Weber State
+2026,14,week14,2026-12-05,team1Home,59,Prairie View,57,Alabama A&M
